@@ -65,7 +65,7 @@ body {
 
 .eyebrow {
   margin: 0 0 clamp(18px, 2.2vh, 30px);
-  color: #e34250;
+  color: #932401;
   font-size: clamp(11px, 0.95vw, 16px);
   font-weight: 700;
   letter-spacing: 0.2em;
@@ -80,7 +80,7 @@ h1 {
 }
 
 h1 span {
-  color: #e34250;
+  color: #932401;
 }
 
 h2 {
@@ -121,7 +121,7 @@ h2 {
 }
 
 .portfolio-button:hover {
-  background: #e34250;
+  background: #932401;
   transform: translateY(-2px);
 }
 
@@ -140,7 +140,7 @@ h2 {
 }
 
 .social-links a:hover {
-  color: #e34250;
+  color: #932401;
 }
 
 /* Keep the split-screen layout on smaller screens while scaling the type down. */
