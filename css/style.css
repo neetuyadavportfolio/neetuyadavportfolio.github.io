@@ -1,33 +1,38 @@
 html,
 body {
+    margin: 0;
     width: 100%;
     height: 100%;
-    margin: 0;
     overflow: hidden;
 }
 
-.hero-section {
+.hero {
+    display: flex;
     width: 100%;
     height: 100vh;
     height: 100dvh;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
     overflow: hidden;
 }
 
-.hero-image {
+.left-section,
+.right-section {
+    width: 50%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.left-section img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
 }
 
-.hero-content {
-    height: 100%;
+.right-section {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    box-sizing: border-box;
-    padding: 30px;
-    overflow: hidden;
+    text-align: center;
+    padding: 30px 5%;
 }
