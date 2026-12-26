@@ -34,3 +34,163 @@ body {
   min-width: 0;
   overflow: hidden;
   background: #8293a1;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+/* Right half: all content vertically centered inside the same viewport */
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  padding: clamp(22px, 4vw, 64px);
+  text-align: center;
+  overflow: hidden;
+}
+
+.intro {
+  width: 100%;
+  max-width: 780px;
+}
+
+.eyebrow {
+  margin: 0 0 clamp(18px, 2.2vh, 30px);
+  color: #e34250;
+  font-size: clamp(11px, 0.95vw, 16px);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(30px, 3.7vw, 66px);
+  line-height: 1.12;
+  font-weight: 750;
+  letter-spacing: -0.045em;
+}
+
+h1 span {
+  color: #e34250;
+}
+
+h2 {
+  margin: clamp(18px, 2.4vh, 30px) 0 0;
+  font-size: clamp(15px, 1.45vw, 25px);
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.description,
+.welcome {
+  color: #666666;
+  font-size: clamp(13px, 1.18vw, 20px);
+  line-height: 1.65;
+}
+
+.description {
+  margin: clamp(22px, 3.2vh, 42px) 0 0;
+}
+
+.welcome {
+  margin: clamp(14px, 2vh, 26px) 0 0;
+}
+
+.portfolio-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  margin-top: clamp(24px, 3.4vh, 44px);
+  padding: 0 42px;
+  border-radius: 999px;
+  background: #111111;
+  color: #ffffff;
+  font-size: clamp(14px, 1.05vw, 18px);
+  text-decoration: none;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.portfolio-button:hover {
+  background: #e34250;
+  transform: translateY(-2px);
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 34px;
+  margin-top: clamp(22px, 3vh, 38px);
+}
+
+.social-links a {
+  color: #171717;
+  font-size: clamp(14px, 1.05vw, 18px);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  color: #e34250;
+}
+
+/* Keep the split-screen layout on smaller screens while scaling the type down. */
+@media (max-width: 900px) {
+  .hero-content {
+    padding: 20px;
+  }
+
+  .eyebrow {
+    letter-spacing: 0.12em;
+  }
+
+  .portfolio-button {
+    min-height: 46px;
+    padding: 0 22px;
+  }
+
+  .social-links {
+    gap: 20px;
+  }
+}
+
+@media (max-height: 650px) {
+  .hero-content {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .eyebrow {
+    margin-bottom: 12px;
+  }
+
+  h2 {
+    margin-top: 12px;
+  }
+
+  .description {
+    margin-top: 16px;
+  }
+
+  .welcome {
+    margin-top: 10px;
+  }
+
+  .portfolio-button {
+    min-height: 42px;
+    margin-top: 16px;
+  }
+
+  .social-links {
+    margin-top: 14px;
+  }
+}
