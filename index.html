@@ -1,96 +1,69 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Neetu Yadav | Portfolio</title>
-
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f5f7fb;
-            color: #222;
-            text-align: center;
-        }
-
-        header {
-            background: #172554;
-            color: white;
-            padding: 70px 20px;
-        }
-
-        h1 {
-            font-size: 42px;
-            margin-bottom: 10px;
-        }
-
-        header p {
-            font-size: 18px;
-        }
-
-        section {
-            padding: 35px 20px;
-            max-width: 750px;
-            margin: auto;
-        }
-
-        .button {
-            display: inline-block;
-            background: #2563eb;
-            color: white;
-            padding: 12px 24px;
-            text-decoration: none;
-            border-radius: 6px;
-            margin-top: 15px;
-        }
-
-        footer {
-            background: #172554;
-            color: white;
-            padding: 20px;
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
-
 <body>
 
-    <header>
-        <h1>Hi, I'm Neetu Yadav</h1>
-        <p>Welcome to my personal portfolio</p>
-        <p>IT Professional | Technology Enthusiast</p>
-        <a href="mailto:your-email@example.com" class="button">
-            Contact Me
-        </a>
-    </header>
+<header class="navbar">
+    <a href="index.html" class="logo">NY.</a>
 
-    <section>
-        <h2>About Me</h2>
+    <button class="menu-toggle" aria-label="Toggle navigation"
+        aria-expanded="false">☰</button>
+
+    <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="hero">
+    <div class="hero-image">
+        <img src="images/profile.jpg" alt="Neetu Yadav">
+    </div>
+
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Neetu Yadav</span></h1>
+
+        <h2>IT Professional & Technology Enthusiast</h2>
+
         <p>
             I am a BCA graduate passionate about technology,
-            learning new skills and building my career in IT.
+            programming, web development and continuous learning.
+            I enjoy exploring new technologies and creating
+            meaningful digital experiences.
         </p>
-    </section>
 
-    <section>
-        <h2>My Skills</h2>
-        <p>Computer Science | Programming | Web Technologies</p>
-    </section>
+        <p>
+            Welcome to my portfolio! Explore my background,
+            skills and projects.
+        </p>
 
-    <section>
-        <h2>My Projects</h2>
-        <p>My projects and professional work will be added here.</p>
-    </section>
+        <a href="projects.html" class="primary-btn">
+            Explore My Portfolio
+        </a>
 
-    <section>
-        <h2>Education</h2>
-        <p>Bachelor of Computer Applications (BCA)</p>
-    </section>
+        <div class="social-links">
+            <a href="https://github.com/neetuyadavportfolio"
+               target="_blank" rel="noopener noreferrer">GitHub</a>
 
-    <footer>
-        <p>© 2026 Neetu Yadav | All Rights Reserved</p>
-    </footer>
+            <a href="https://www.linkedin.com/"
+               target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+    </div>
+</main>
+
+<footer>
+    © <span class="year"></span> Neetu Yadav. All Rights Reserved.
+</footer>
 
 </body>
 </html>
