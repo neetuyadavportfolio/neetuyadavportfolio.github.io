@@ -84,7 +84,7 @@ body {
 }
 
 .hero-image {
-    min-height: 550px;
+    min-height: auto;
 }
 
 .hero-image img {
