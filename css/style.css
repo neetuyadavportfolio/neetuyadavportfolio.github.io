@@ -83,10 +83,6 @@ body {
     background: #eaeaea;
 }
 
-.hero-image {
-    min-height: auto;
-}
-
 .hero-image img {
     width: 100%;
     height: 100vh;
