@@ -1,0 +1,463 @@
+
+/* =====================================
+   NEETU YADAV - PROJECT CASE STUDIES
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f8f8f5;
+  color: #20211f;
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.project-container {
+  width: min(1160px, calc(100% - 60px));
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+.project-nav {
+  min-height: 85px;
+  padding: 20px max(30px, calc((100% - 1160px) / 2));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e5de;
+  gap: 25px;
+}
+
+.project-logo {
+  font: 800 21px 'Manrope', sans-serif;
+  letter-spacing: -1px;
+  white-space: nowrap;
+}
+
+.project-logo span {
+  font-weight: 400;
+}
+
+.project-nav nav {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.project-nav nav a {
+  color: #77786f;
+  font-size: 12px;
+}
+
+.project-nav nav a.active,
+.project-nav nav a:hover {
+  color: #20211f;
+}
+
+.project-nav nav .nav-contact {
+  background: #20211f;
+  color: white;
+  padding: 12px 19px;
+  border-radius: 30px;
+}
+
+/* INTRO */
+
+.project-intro {
+  padding: 100px 0 60px;
+}
+
+.project-eyebrow {
+  color: #85867e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.project-intro h1 {
+  font: 700 clamp(65px, 9vw, 112px)/.95 'Manrope', sans-serif;
+  letter-spacing: -8px;
+  margin: 35px 0;
+}
+
+.project-intro h1 em,
+.case-heading h2 em,
+.ai-content h2 em,
+.project-contact h2 em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.intro-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+}
+
+.intro-bottom p {
+  max-width: 570px;
+  color: #77786f;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.scroll-link {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.scroll-link span {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #bfc0b8;
+  border-radius: 50%;
+  font-size: 19px;
+}
+
+.project-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  border-top: 1px solid #deded7;
+  padding-top: 25px;
+  margin-top: 70px;
+}
+
+.project-summary div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.project-summary strong {
+  font: 700 34px 'Manrope', sans-serif;
+  letter-spacing: -2px;
+}
+
+.project-summary strong span {
+  color: #91ae55;
+}
+
+.project-summary small {
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  color: #77786f;
+}
+
+/* CASE STUDY INTRO */
+
+.case-study-section {
+  padding: 70px 0 110px;
+}
+
+.case-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 35px;
+  margin-bottom: 45px;
+}
+
+.case-heading h2 {
+  font: 600 clamp(42px, 5vw, 65px)/1.05 'Manrope', sans-serif;
+  letter-spacing: -4px;
+  margin: 15px 0 0;
+}
+
+.case-heading > p {
+  max-width: 390px;
+  font-size: 13px;
+  color: #77786f;
+  line-height: 1.9;
+}
+
+/* CASE STUDY ROW */
+
+.case-study {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 65px;
+  align-items: center;
+  padding: 40px 0;
+  border-bottom: 1px solid #e1e1da;
+  scroll-margin-top: 30px;
+}
+
+.case-study.reverse .case-image {
+  order: 2;
+}
+
+.case-study.reverse .case-content {
+  order: 1;
+}
+
+.case-image {
+  position: relative;
+  height: 340px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #e9e8e1;
+}
+
+.case-image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.case-study:hover .case-image img {
+  transform: scale(1.04);
+}
+
+.case-image > span {
+  position: absolute;
+  top: 17px;
+  left: 17px;
+  padding: 8px 12px;
+  background: #ffffffd9;
+  border-radius: 30px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.case-category {
+  font-size: 9px;
+  color: #89976e;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.case-content h3 {
+  font: 700 clamp(25px, 3vw, 35px)/1.2 'Manrope', sans-serif;
+  letter-spacing: -1.4px;
+  margin: 16px 0;
+}
+
+.case-content > p {
+  font-size: 13px;
+  color: #77786f;
+  line-height: 1.9;
+}
+
+.case-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0;
+}
+
+.case-tags span {
+  padding: 8px 12px;
+  border: 1px solid #deded7;
+  border-radius: 30px;
+  font-size: 10px;
+  color: #64665f;
+}
+
+.case-content .case-role {
+  padding-top: 15px;
+  border-top: 1px solid #e3e3dc;
+  font-size: 11px;
+}
+
+.case-role strong {
+  color: #30312d;
+}
+
+/* AI SECTION */
+
+.ai-section {
+  background: #242923;
+  color: white;
+  padding: 95px 0;
+}
+
+.ai-content h2 {
+  font: 600 clamp(45px, 6vw, 75px)/1.05 'Manrope', sans-serif;
+  letter-spacing: -4px;
+  margin: 25px 0;
+}
+
+.ai-content h2 em {
+  color: #d9ff83;
+}
+
+.ai-content > p {
+  max-width: 650px;
+  color: #c4c9bf;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.light-button,
+.dark-button {
+  display: inline-block;
+  padding: 15px 23px;
+  margin-top: 25px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.light-button {
+  background: #d9ff83;
+  color: #20211f;
+}
+
+.light-button:hover {
+  background: white;
+}
+
+/* CONTACT */
+
+.project-contact {
+  text-align: center;
+  padding: 110px 0;
+}
+
+.project-contact h2 {
+  font: 600 clamp(45px, 6vw, 75px)/1.05 'Manrope', sans-serif;
+  letter-spacing: -4px;
+  margin: 25px 0;
+}
+
+.project-contact > .project-container > p {
+  max-width: 540px;
+  margin: auto;
+  font-size: 14px;
+  line-height: 1.9;
+  color: #77786f;
+}
+
+.dark-button {
+  background: #20211f;
+  color: white;
+}
+
+.dark-button:hover {
+  background: #839c51;
+}
+
+/* FOOTER */
+
+.project-footer {
+  background: #eae9e2;
+  padding: 35px max(30px, calc((100% - 1160px) / 2)) 20px;
+}
+
+.project-footer p {
+  color: #77786f;
+  font-size: 11px;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 20px;
+  margin: 22px 0;
+}
+
+.footer-nav a {
+  font-size: 11px;
+}
+
+.project-footer small {
+  display: block;
+  border-top: 1px solid #d5d5cc;
+  padding-top: 17px;
+  color: #77786f;
+  font-size: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 800px) {
+
+  .project-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 25px;
+  }
+
+  .project-nav nav {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .project-intro {
+    padding-top: 65px;
+  }
+
+  .project-intro h1 {
+    letter-spacing: -5px;
+  }
+
+  .intro-bottom,
+  .case-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .case-study {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .case-study.reverse .case-image,
+  .case-study.reverse .case-content {
+    order: initial;
+  }
+
+  .case-image {
+    height: 330px;
+  }
+}
+
+@media(max-width: 500px) {
+
+  .project-container {
+    width: calc(100% - 38px);
+  }
+
+  .project-intro h1 {
+    font-size: 62px;
+    letter-spacing: -4px;
+  }
+
+  .project-summary {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 25px;
+  }
+
+  .case-image {
+    height: 245px;
+  }
+
+  .case-content h3 {
+    font-size: 26px;
+  }
+
+  .ai-content h2,
+  .project-contact h2 {
+    letter-spacing: -2px;
+  }
+}
